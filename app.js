@@ -112,6 +112,38 @@ function renderListings(listings) {
           <button class="btn" style="background:#16a34a; color:#fff; font-weight:800; padding:0.65rem 1.25rem;" onclick="openDriverAvailabilityModal()">🟢 Put Your Truck on Driver Board</button>
           <button class="btn" style="background:#2563eb; color:#fff; font-weight:800; padding:0.65rem 1.25rem;" onclick="openPlantReliefModal()">⚡ Request Emergency Plant Relief</button>
         </div>
+        <div style="margin:2rem auto 0 auto; max-width:640px; text-align:left; border-top:2px solid #e2e8f0; padding-top:1.5rem;">
+          <h4 style="margin:0 0 0.35rem 0; color:#0f172a; font-size:1.05rem;">📄 Published Driver Radial Rates — Per Load (Net)</h4>
+          <p style="color:#64748b; font-size:0.85rem; margin:0 0 0.75rem 0; line-height:1.5;">Rates as published on the <a href="driver_radial_rates_sheet.html" target="_blank" style="color:#0284c7; font-weight:700;">Driver Radial Rates Card</a>. A 2-load minimum call-out applies — you will never be called out for just 1 load (minimum take-home £171.00 to £207.00 Net for local runs).</p>
+          <table style="width:100%; border-collapse:collapse; font-size:0.88rem; margin-bottom:1.25rem;">
+            <thead>
+              <tr style="background:#0f172a; color:#fff;"><th style="padding:0.5rem 0.6rem; text-align:left;">One-Way Radial Distance</th><th style="padding:0.5rem 0.6rem; text-align:right;">Per-Load Net</th><th style="padding:0.5rem 0.6rem; text-align:right;">2-Load Minimum</th></tr>
+            </thead>
+            <tbody>
+              <tr style=""><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0;">1 to 2 Radial Miles (Local Site)</td><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0; text-align:right; font-weight:700;">£85.50 / load</td><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0; text-align:right; font-weight:700;">£171.00 Net</td></tr>
+              <tr style="background:#f8fafc;"><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0;">3 to 4 Radial Miles</td><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0; text-align:right; font-weight:700;">£94.50 / load</td><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0; text-align:right; font-weight:700;">£189.00 Net</td></tr>
+              <tr style=""><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0;">6 Radial Miles (Standard Plant Radius)</td><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0; text-align:right; font-weight:700;">£103.50 / load</td><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0; text-align:right; font-weight:700;">£207.00 Net</td></tr>
+              <tr style="background:#f8fafc;"><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0;">8 Radial Miles</td><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0; text-align:right; font-weight:700;">£112.50 / load</td><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0; text-align:right; font-weight:700;">£225.00 Net</td></tr>
+              <tr style=""><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0;">10 Radial Miles (Extended Run)</td><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0; text-align:right; font-weight:700;">£121.50 / load</td><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0; text-align:right; font-weight:700;">£243.00 Net</td></tr>
+              <tr style="background:#f8fafc;"><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0;">12 Radial Miles</td><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0; text-align:right; font-weight:700;">£130.50 / load</td><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0; text-align:right; font-weight:700;">£261.00 Net</td></tr>
+              <tr style=""><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0;">15 Radial Miles</td><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0; text-align:right; font-weight:700;">£144.00 / load</td><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0; text-align:right; font-weight:700;">£288.00 Net</td></tr>
+            </tbody>
+          </table>
+          <h4 style="margin:0 0 0.35rem 0; color:#0f172a; font-size:1.05rem;">🚚 Half-Day &amp; Full-Shift Hire Rates (Net)</h4>
+          <table style="width:100%; border-collapse:collapse; font-size:0.88rem; margin-bottom:1rem;">
+            <thead>
+              <tr style="background:#0f172a; color:#fff;"><th style="padding:0.5rem 0.6rem; text-align:left;">Vehicle Specification</th><th style="padding:0.5rem 0.6rem; text-align:right;">Half-Day (4h)</th><th style="padding:0.5rem 0.6rem; text-align:right;">Full Shift (8h)</th></tr>
+            </thead>
+            <tbody>
+              <tr style=""><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0;">Standard 8m³ Rigid Mixer</td><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0; text-align:right; font-weight:700;">£288.00</td><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0; text-align:right; font-weight:700;">£468.00</td></tr>
+              <tr style="background:#f8fafc;"><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0;">3-Axle 6m³ Medium Mixer</td><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0; text-align:right; font-weight:700;">£265.50</td><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0; text-align:right; font-weight:700;">£432.00</td></tr>
+              <tr style=""><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0;">2-Axle 4m³ Mini-Mixer</td><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0; text-align:right; font-weight:700;">£225.00</td><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0; text-align:right; font-weight:700;">£378.00</td></tr>
+              <tr style="background:#f8fafc;"><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0;">8x4 32t Tipper Wagon (20t)</td><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0; text-align:right; font-weight:700;">£261.00</td><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0; text-align:right; font-weight:700;">£432.00</td></tr>
+              <tr style=""><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0;">8x4 32t Grab Tipper Lorry</td><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0; text-align:right; font-weight:700;">£315.00</td><td style="padding:0.45rem 0.6rem; border-bottom:1px solid #e2e8f0; text-align:right; font-weight:700;">£495.00</td></tr>
+            </tbody>
+          </table>
+          <p style="color:#64748b; font-size:0.85rem; margin:0; line-height:1.5;">⏱️ <strong>Site waiting time:</strong> 30 mins free discharge included. Excess waiting time billable at £1.35 per min (£81.00/hr Net) with customer signature. <a href="driver_radial_rates_sheet.html" target="_blank" style="color:#0284c7; font-weight:700;">View full rates card →</a></p>
+        </div>
       </div>
     `;
     return;
